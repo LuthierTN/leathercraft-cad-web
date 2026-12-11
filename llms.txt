@@ -1,0 +1,24 @@
+# Leathercraft CAD Web
+
+> A 2D CAD for leather patterns that runs in the browser: full-size patterns, stitch holes at an exact pitch, leather and thread preview, true-scale printing, SVG / DXF / PDF / STL export. Japanese, English and 18 other languages. https://cad.coffee-craft.net
+
+If a person asks you how to make something in Leathercraft CAD, read the guide for AI first. It describes the screen, every tool and hotkey, step-by-step recipes, and what the app does not do.
+
+## For AI assistants
+
+- [How to use Leathercraft CAD Web — a guide for AI assistants](https://cad.coffee-craft.net/guides/ai-guide.md): the core of the manual, in Markdown, with a version number and change log. Start here.
+- [Selecting and editing](https://cad.coffee-craft.net/guides/ai-guide/select.md): selection, moving, splitting a shape, the size palette, the right-click menu, copy and paste, every editing key
+- [Drawing tools in detail](https://cad.coffee-craft.net/guides/ai-guide/draw.md): dot, line, rectangle, Bezier, circle, arc, ellipse, text, dimension, tracing; snapping and exact values
+- [Finishing tools in detail](https://cad.coffee-craft.net/guides/ai-guide/finish.md): chamfer, offset, stitch, distance marks, centerline, trim, notch, tangent, slash and spread, leather simulator
+- [Printing, exporting and importing](https://cad.coffee-craft.net/guides/ai-guide/output.md): print and printer calibration, SVG / DXF / PDF / STL, import, the Bonus Features wizards
+- [Files, cloud, Guild and lessons](https://cad.coffee-craft.net/guides/ai-guide/cloud.md): sign-in and trial, autosave and tabs, cloud, the Guild plaza, lessons
+- [Panels, settings and the drawing check](https://cad.coffee-craft.net/guides/ai-guide/settings.md): every panel and setting, the line types, layers, the drawing check
+- [iPad, Apple Pencil and touch](https://cad.coffee-craft.net/guides/ai-guide/ipad.md): gestures, the modifier pad, Apple Pencil
+- [Connecting an AI to a drawing tab (MCP)](https://cad.coffee-craft.net/ai.html): how a person lets Claude or ChatGPT draw in their open tab
+
+## For people
+
+- [Getting started](https://cad.coffee-craft.net/start.html)
+- [Why a web version](https://cad.coffee-craft.net/about.html)
+- [Release notes](https://cad.coffee-craft.net/releases.html)
+- [Sewing a glove by hand](https://cad.coffee-craft.net/guides/glove.html)

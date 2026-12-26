@@ -1,0 +1,66 @@
+# Leathercraft CAD Web
+
+> A 2D CAD for leather patterns that runs in the browser: full-size patterns, stitch holes at an exact pitch, leather and thread preview, true-scale printing, SVG / DXF / PDF / STL export. Japanese, English and 18 other languages. https://cad.coffee-craft.net
+
+If a person asks you how to make something in Leathercraft CAD, read the guide for AI first. It describes the screen, every tool and hotkey, step-by-step recipes, and what the app does not do.
+
+## For AI assistants
+
+- [How to use Leathercraft CAD Web — a guide for AI assistants](https://cad.coffee-craft.net/guides/ai-guide.md): the core of the manual, in Markdown, with a version number and change log. Start here.
+- [Selecting and editing](https://cad.coffee-craft.net/guides/ai-guide/select.md): selection, moving, splitting a shape, the size palette, the right-click menu, copy and paste, every editing key
+- [Drawing tools in detail](https://cad.coffee-craft.net/guides/ai-guide/draw.md): dot, line, rectangle, Bezier, circle, arc, ellipse, text, dimension, tracing; snapping and exact values
+- [Finishing tools in detail](https://cad.coffee-craft.net/guides/ai-guide/finish.md): chamfer, offset, stitch, distance marks, centerline, trim, notch, tangent, slash and spread, leather simulator
+- [Printing, exporting and importing](https://cad.coffee-craft.net/guides/ai-guide/output.md): print and printer calibration, SVG / DXF / PDF / STL, import, the Bonus Features wizards
+- [Files, cloud, Guild and lessons](https://cad.coffee-craft.net/guides/ai-guide/cloud.md): sign-in and trial, autosave and tabs, cloud, the Guild plaza, lessons
+- [Panels, settings and the drawing check](https://cad.coffee-craft.net/guides/ai-guide/settings.md): every panel and setting, the line types, layers, the drawing check
+- [iPad, Apple Pencil and touch](https://cad.coffee-craft.net/guides/ai-guide/ipad.md): gestures, the modifier pad, Apple Pencil
+- [Connecting an AI to a drawing tab (MCP)](https://cad.coffee-craft.net/ai.html): how a person lets Claude, ChatGPT, Gemini or Grok draw in their open tab
+
+## For people
+
+- [Help](https://cad.coffee-craft.net/help/en/): task pages for people (also in Japanese at /help/ja/)
+- [FAQ](https://cad.coffee-craft.net/help/en/faq.html): price and trial, stitch pitch, printing, laser export, saving, the Guild, AI
+- [Space stitch holes evenly along a stitch line (pitch and hole count)](https://cad.coffee-craft.net/help/en/stitch-holes.html)
+- [Printing a pattern at actual size](https://cad.coffee-craft.net/help/en/print-actual-size.html)
+- [Printing a large pattern across several sheets: arranging pages](https://cad.coffee-craft.net/help/en/print-layout.html)
+- [Exporting a pattern for a laser cutter](https://cad.coffee-craft.net/help/en/laser-svg.html)
+- [Drawing straight lines](https://cad.coffee-craft.net/help/en/tool-line.html)
+- [Drawing rectangles](https://cad.coffee-craft.net/help/en/tool-rectangle.html)
+- [Drawing circles and arcs](https://cad.coffee-craft.net/help/en/tool-circle-arc.html)
+- [Drawing and editing Bezier curves](https://cad.coffee-craft.net/help/en/tool-bezier.html)
+- [Rounding and cutting corners (Chamfer)](https://cad.coffee-craft.net/help/en/tool-chamfer.html)
+- [Draw a stitch line or a seam allowance: parallel lines (Offset)](https://cad.coffee-craft.net/help/en/tool-offset.html)
+- [Cutting away part of a line (Trim)](https://cad.coffee-craft.net/help/en/tool-trim.html)
+- [Placing a mark point (Dot)](https://cad.coffee-craft.net/help/en/tool-dot.html)
+- [Marking a point at a set distance (Distance)](https://cad.coffee-craft.net/help/en/tool-distance.html)
+- [Marking the middle or equal divisions (Centerline)](https://cad.coffee-craft.net/help/en/tool-centerline.html)
+- [Cutting a V into an edge (Notch)](https://cad.coffee-craft.net/help/en/tool-notch.html)
+- [Drawing a line or circle tangent to two circles (Tangent)](https://cad.coffee-craft.net/help/en/tool-tangent.html)
+- [Adding text to a pattern (Text)](https://cad.coffee-craft.net/help/en/tool-text.html)
+- [Writing measurements on the drawing (Dimension)](https://cad.coffee-craft.net/help/en/tool-dimension.html)
+- [Selecting, moving and resizing shapes (Select)](https://cad.coffee-craft.net/help/en/tool-select.html)
+- [Drawing one half and mirroring it (Mirror Copy)](https://cad.coffee-craft.net/help/en/tool-mirror-copy.html)
+- [Flipping and rotating shapes (Flip H, Flip V, Rotate)](https://cad.coffee-craft.net/help/en/tool-flip-rotate.html)
+- [Treating several shapes as one (Group, Ungroup)](https://cad.coffee-craft.net/help/en/tool-group.html)
+- [Joining a line that is split in two (Merge into one line)](https://cad.coffee-craft.net/help/en/tool-merge-lines.html)
+- [Locking shapes so they cannot move (Lock and Unlock)](https://cad.coffee-craft.net/help/en/tool-lock.html)
+- [Aligning pieces and spacing them evenly (Align and Distribute)](https://cad.coffee-craft.net/help/en/tool-align.html)
+- [See your pattern in real leather (Leather Simulator)](https://cad.coffee-craft.net/help/en/tool-leather-simulator.html)
+- [Draw an ellipse (Ellipse)](https://cad.coffee-craft.net/help/en/tool-ellipse.html)
+- [Slash a pattern open to widen or tighten it (Slash and spread)](https://cad.coffee-craft.net/help/en/tool-slash.html)
+- [Add darts to a pouch body so it bulges (Dart)](https://cad.coffee-craft.net/help/en/tool-dart.html)
+- [Find and repair tiny gaps and misalignments (Drawing check)](https://cad.coffee-craft.net/help/en/tool-drawing-check.html)
+- [Turn a paper pattern or a photo into a digital pattern (Tracing)](https://cad.coffee-craft.net/help/en/tool-tracing.html)
+- [Import a pattern from PDF, SVG or DXF](https://cad.coffee-craft.net/help/en/import-pdf-svg-dxf.html)
+- [Use line types for cut lines, stitch lines and guides](https://cad.coffee-craft.net/help/en/tool-line-types.html)
+- [Keep pieces apart with layers](https://cad.coffee-craft.net/help/en/tool-layers.html)
+- [Split a line or curve in two](https://cad.coffee-craft.net/help/en/tool-split.html)
+- [Copy and paste shapes](https://cad.coffee-craft.net/help/en/tool-copy-paste.html)
+- [Zoom in and out, and move around the drawing](https://cad.coffee-craft.net/help/en/view-zoom-pan.html)
+- [Save and open drawings: autosave draft, cloud, files](https://cad.coffee-craft.net/help/en/save-and-open.html)
+- [The Guild: find members' patterns, licenses, the board, publishing your own](https://cad.coffee-craft.net/help/en/guild.html)
+- [Change settings: the six tabs of the Settings dialog](https://cad.coffee-craft.net/help/en/settings.html)
+- [Getting started](https://cad.coffee-craft.net/start.html)
+- [Why a web version](https://cad.coffee-craft.net/about.html)
+- [Release notes](https://cad.coffee-craft.net/releases.html)
+- [Sewing a glove by hand](https://cad.coffee-craft.net/guides/glove.html)

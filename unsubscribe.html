@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leathercraft CAD Web — お知らせメールの停止 / Stop news by e-mail</title>
+  <meta name="robots" content="noindex">
+  <!-- The address carries the reader's stop-link id: no analytics on this page, and no referrer leaves it. -->
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src https://auth.coffee-craft.net; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png">
+  <meta name="theme-color" content="#1a1a1e">
+  <link rel="stylesheet" href="_legal.css?v=2">
+  <style>
+    #unsub button { font:inherit; font-weight:bold; padding:9px 18px; border:0; border-radius:6px; background:#3a6ea8; color:#fff; cursor:pointer; }
+    #unsub button:disabled { opacity:.5; cursor:default; }
+    #unsub .ok { color:#8fd19e; } #unsub .bad { color:#e07a7a; }
+  </style>
+</head>
+<body>
+<main id="unsub">
+  <nav class="top"><a href="./">← Leathercraft CAD Web</a></nav>
+  <h1 id="u-title"></h1>
+  <p id="u-text"></p>
+  <p><button type="button" id="u-stop"></button></p>
+  <p id="u-msg" role="status"></p>
+  <p class="meta" id="u-note"></p>
+</main>
+<script src="unsubscribe.js"></script>
+</body>
+</html>

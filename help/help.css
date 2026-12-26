@@ -1,0 +1,50 @@
+/* Help pages (tools/docs/help.mjs). On top of _legal.css. */
+main { max-width:780px; }
+h1 { font-size:24px; line-height:1.4; margin-bottom:6px; }
+h2 { font-size:18px; margin-top:36px; }
+h3 { font-size:15.5px; color:#f0ece4; margin:22px 0 4px; }
+article p, article li { font-size:15.5px; }
+b.ui { color:#f0ece4; font-weight:600; background:#2a2a31; border:1px solid #3a3a45; border-radius:4px; padding:0 5px; white-space:nowrap; font-size:0.93em; }
+code { background:#26262c; border-radius:3px; padding:1px 4px; font-size:0.92em; }
+.lang a { border:1px solid #444; color:#e8b44a; padding:2px 8px; font-size:11px; border-radius:4px; text-decoration:none; }
+ul.toc { list-style:none; padding:10px 14px; background:#222226; border:1px solid #3a3a45; border-radius:6px; font-size:14px; }
+ul.toc li { margin:2px 0; }
+ul.pages { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(230px, 1fr)); gap:10px; }
+ul.pages li { margin:0; background:#222226; border:1px solid #3a3a45; border-radius:8px; padding:10px 14px; }
+ul.pages a { display:flex; align-items:flex-start; gap:8px; font-weight:600; text-decoration:none; }
+i.ico { display:inline-flex; gap:3px; flex:none; color:#f0ece4; background:#2f2f37; border:1px solid #4a4a57; border-radius:6px; padding:4px; }
+i.ico svg { width:22px; height:22px; display:block; }
+h1 i.ico { vertical-align:-7px; margin-right:10px; }
+h1 i.ico svg { width:26px; height:26px; }
+ul.pages a:hover { text-decoration:underline; }
+ul.pages span { display:block; color:#aaa; font-size:12.5px; line-height:1.6; margin-top:2px; }
+.cta { margin:40px 0 8px; padding:14px 18px; border:1px solid #c8922a; border-radius:8px; background:#26221a; }
+.cta p { margin:4px 0; }
+.cta .btn { display:inline-block; background:#c8922a; color:#1a1a1e; font-weight:700; padding:7px 16px; border-radius:6px; text-decoration:none; }
+p.note { margin:12px 0; }
+.tbl { overflow-x:auto; margin:14px 0 18px; }
+table { border-collapse:collapse; width:100%; font-size:.95em; }
+th, td { border:1px solid #3a3a45; padding:7px 10px; text-align:left; vertical-align:top; }
+th { background:#26262e; font-weight:600; }
+figure { margin:16px 0 20px; }
+figure img { display:block; max-width:100%; height:auto; border:1px solid #3a3a45; border-radius:8px; background:#F7F9FB; }
+figcaption { color:#aaa; font-size:13px; line-height:1.6; margin-top:6px; }
+.figs { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:14px; margin:16px 0 20px; align-items:start; }
+.figs figure { margin:0; }
+nav.genres { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 4px; }
+nav.genres a { border:1px solid #4a4a57; background:#26262e; color:#e8b44a; padding:4px 12px; border-radius:14px; font-size:13.5px; text-decoration:none; }
+nav.genres a:hover { border-color:#c8922a; }
+h3.genre { font-size:16.5px; margin:30px 0 10px; padding-left:10px; border-left:4px solid #c8922a; scroll-margin-top:12px; }
+/* Ad slots (ads.js). Hidden until ads.js switches one on. The height is reserved so the text does not jump. */
+aside.ad { display:none; }
+aside.ad.on { display:block; margin:30px 0; padding:6px 12px 12px; border:1px solid #33333c; border-radius:8px; background:#1e1e22; min-height:296px; }
+aside.ad.on::before { content:attr(data-label); display:block; color:#77777f; font-size:11px; letter-spacing:.08em; margin-bottom:6px; }
+aside.ad.demo::after { content:''; display:block; height:250px; border-radius:6px; background:repeating-linear-gradient(135deg, #2a2a31 0 12px, #26262c 12px 24px); }
+/* No ad came back for the slot (AdSense marks the <ins>): take the empty box away. */
+aside.ad.on:has(ins[data-ad-status="unfilled"]) { display:none; }
+/* Side slot: fixed beside the 780px article, wide screens only (ads.js does not request it below 1220px). */
+aside.ad[data-slot="side"].on { position:fixed; top:88px; left:calc(50% + 430px); width:160px; min-height:600px; margin:0; padding:6px 6px 8px; box-sizing:content-box; }
+@media (min-width:1500px) { aside.ad[data-slot="side"].on { width:300px; } }
+@media (max-width:1219px) { aside.ad[data-slot="side"] { display:none !important; } }
+@media (max-height:739px) { aside.ad[data-slot="side"] { display:none !important; } }
+aside.ad[data-slot="side"].demo::after { height:600px; }
